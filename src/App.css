@@ -1,0 +1,56 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  width: 100%;
+}
+
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* MENU lateral / topo */
+.sidebar {
+  background-color: #d9b3b3;
+  color: #333;
+  padding: 20px;
+  text-align: center;
+}
+
+/* CONTEÚDO principal */
+.content {
+  flex: 1;
+  padding: 20px;
+  background-color: white;
+  overflow-y: auto;
+  text-align: center;
+  width: 100%;
+}
+
+/* ------------- DESKTOP ------------- */
+@media (min-width: 601px) {
+  .layout {
+    flex-direction: row;
+  }
+
+  .sidebar {
+    width: 200px;
+    height: 100vh;
+    text-align: center;
+  }
+
+  .content {
+    height: 100vh;
+  }
+}
